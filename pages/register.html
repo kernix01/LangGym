@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Создание аккаунта LangGym для сохранения языкового прогресса.">
+  <title>Создать аккаунт — LangGym</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body class="auth-page">
+  <main class="auth-shell">
+    <section class="auth-aside" aria-labelledby="auth-intro-title">
+      <a class="brand" href="../index.html" aria-label="LangGym, главная">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="brand-glyph">语</span>
+          <span class="brand-glyph">学</span>
+          <span class="brand-glyph">声</span>
+        </span>
+        <span>
+          <span class="brand-name">LangGym</span>
+          <span class="brand-meaning">
+            <span>语 — язык</span>
+            <span>学 — учиться</span>
+            <span>声 — голос</span>
+          </span>
+        </span>
+      </a>
+
+      <div class="auth-aside-copy">
+        <p class="eyebrow">Твой языковой профиль</p>
+        <h1 id="auth-intro-title">Продолжай с того места, где остановился.</h1>
+        <p>Один аккаунт хранит выбранные языки, словарь, серии занятий и прогресс по уровням.</p>
+      </div>
+
+      <a class="auth-back-link" href="dashboard.html">Вернуться к китайскому курсу</a>
+    </section>
+
+    <section class="auth-main" aria-labelledby="register-title">
+      <div class="auth-panel card">
+        <header class="auth-heading">
+          <span class="badge">Новый аккаунт</span>
+          <h2 id="register-title">Создать аккаунт</h2>
+          <p>Начни без заполненного прогресса. Первые результаты появятся после занятий.</p>
+        </header>
+
+        <form class="auth-form" id="register-form" method="post">
+          <div class="auth-field">
+            <label for="register-name">Имя</label>
+            <input id="register-name" name="name" type="text" autocomplete="name" placeholder="Как к тебе обращаться" required minlength="2" maxlength="40">
+          </div>
+
+          <div class="auth-field">
+            <label for="register-email">Электронная почта</label>
+            <input id="register-email" name="email" type="email" autocomplete="email" placeholder="name@example.com" required>
+          </div>
+
+          <div class="auth-field">
+            <label for="register-password">Пароль</label>
+            <input id="register-password" name="password" type="password" autocomplete="new-password" placeholder="Не менее 8 символов" required minlength="8">
+            <small>Используй не менее 8 символов.</small>
+          </div>
+
+          <div class="auth-field">
+            <label for="register-password-confirm">Повтори пароль</label>
+            <input id="register-password-confirm" name="passwordConfirm" type="password" autocomplete="new-password" placeholder="Повтори пароль" required minlength="8">
+          </div>
+
+          <label class="auth-check">
+            <input name="terms" type="checkbox" required>
+            <span>Я принимаю условия использования и политику конфиденциальности.</span>
+          </label>
+
+          <p class="auth-message" id="register-message" aria-live="polite"></p>
+          <button class="button auth-submit" type="submit">Создать аккаунт</button>
+        </form>
+
+        <p class="auth-switch">Уже есть аккаунт? <a href="login.html">Войти</a></p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

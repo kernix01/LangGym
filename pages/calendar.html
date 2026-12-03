@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Календарь — LangGym</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true"><span class="brand-glyph">语</span><span class="brand-glyph">学</span><span class="brand-glyph">声</span></span><span><span class="brand-name">LangGym</span><span class="brand-meaning"><span>语 — язык</span><span>学 — учиться</span><span>声 — голос</span></span></span></a>
+      <p class="language-caption">中文 · Mandarin · HSK 3.0</p>
+      <nav class="sidebar-nav" aria-label="Китайский курс"><a href="dashboard.html">Обзор</a><a href="hsk-path.html">Путь HSK</a><a href="lesson.html">Уроки</a><a href="pronunciation.html">Произношение</a><a href="vocabulary.html">Словарь</a><a href="practice.html">Практика</a><a href="conversations.html">Диалоги</a><a href="progress.html">Прогресс</a><a href="calendar.html" aria-current="page">Календарь</a></nav>
+      <div class="sidebar-footer"><div class="streak-label">0 дней подряд</div><div class="progress-track"><span style="width:0%"></span></div><div class="sidebar-level">HSK 3.0 · Ур. 1 · 0%</div></div>
+    </aside>
+    <div class="main-column">
+      <header class="topbar"><div class="topbar-language">Китайский <span class="badge">HSK 3.0 · Ур. 1</span></div><label class="search-field"><span class="sr-only">Поиск</span><input type="search" placeholder="Найти урок, слово или звук"></label><a class="profile-button guest-button" href="login.html">Войти</a></header>
+      <main class="page">
+        <header class="page-heading"><div><h1>Календарь занятий</h1><p>Ритм важнее идеального дня. Здесь видно занятия, повторения и дни отдыха.</p></div><span class="badge">Ноябрь · 0 занятий</span></header>
+        <div class="calendar-layout">
+          <section class="calendar-panel card" aria-label="Календарь на ноябрь">
+            <div class="toolbar"><button class="icon-button" aria-label="Предыдущий месяц">←</button><h2 class="section-heading" style="margin:0 auto">Ноябрь 2026</h2><button class="icon-button" aria-label="Следующий месяц">→</button></div>
+            <div class="calendar-weekdays"><span>Пн</span><span>Вт</span><span>Ср</span><span>Чт</span><span>Пт</span><span>Сб</span><span>Вс</span></div>
+            <div class="calendar-grid">
+              <div class="calendar-day outside"><strong>26</strong></div><div class="calendar-day outside"><strong>27</strong></div><div class="calendar-day outside"><strong>28</strong></div><div class="calendar-day outside"><strong>29</strong></div><div class="calendar-day outside"><strong>30</strong></div><div class="calendar-day outside"><strong>31</strong></div><div class="calendar-day"><strong>1</strong></div>
+              <div class="calendar-day"><strong>2</strong></div><div class="calendar-day"><strong>3</strong></div><div class="calendar-day"><strong>4</strong></div><div class="calendar-day"><strong>5</strong></div><div class="calendar-day"><strong>6</strong></div><div class="calendar-day"><strong>7</strong></div><div class="calendar-day"><strong>8</strong></div>
+              <div class="calendar-day"><strong>9</strong></div><div class="calendar-day"><strong>10</strong></div><div class="calendar-day"><strong>11</strong></div><div class="calendar-day"><strong>12</strong></div><div class="calendar-day"><strong>13</strong></div><div class="calendar-day"><strong>14</strong></div><div class="calendar-day"><strong>15</strong></div>
+              <div class="calendar-day"><strong>16</strong></div><div class="calendar-day"><strong>17</strong></div><div class="calendar-day"><strong>18</strong></div><div class="calendar-day"><strong>19</strong></div><div class="calendar-day"><strong>20</strong></div><div class="calendar-day"><strong>21</strong></div><div class="calendar-day"><strong>22</strong></div>
+              <div class="calendar-day"><strong>23</strong></div><div class="calendar-day"><strong>24</strong></div><div class="calendar-day"><strong>25</strong></div><div class="calendar-day"><strong>26</strong></div><div class="calendar-day today"><strong>27</strong><small>Сегодня</small></div><div class="calendar-day"><strong>28</strong></div><div class="calendar-day"><strong>29</strong></div>
+            </div>
+          </section>
+          <aside class="calendar-summary dark-card card"><span class="summary-number">0</span><div><p class="eyebrow">Текущая серия</p><h2 style="margin:8px 0">0 дней подряд</h2><p style="color:#bfd5ce;line-height:1.55">Здесь появится серия после первого завершённого занятия.</p></div><div class="progress-track"><span style="width:0%;background:var(--gold)"></span></div><div class="card" style="padding:18px;background:var(--jade-panel);border-color:transparent"><strong>Сегодня</strong><p style="color:#bfd5ce">Занятий пока нет</p></div><a class="button button-secondary" href="lesson.html">Начать первое занятие</a></aside>
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Обзор — LangGym</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true"><span class="brand-glyph">语</span><span class="brand-glyph">学</span><span class="brand-glyph">声</span></span>
+        <span><span class="brand-name">LangGym</span><span class="brand-meaning"><span>语 — язык</span><span>学 — учиться</span><span>声 — голос</span></span></span>
+      </a>
+      <p class="language-caption">中文 · Mandarin · HSK 3.0</p>
+      <nav class="sidebar-nav" aria-label="Китайский курс">
+        <a href="dashboard.html" aria-current="page">Обзор</a><a href="hsk-path.html">Путь HSK</a><a href="lesson.html">Уроки</a><a href="pronunciation.html">Произношение</a><a href="vocabulary.html">Словарь</a><a href="practice.html">Практика</a><a href="conversations.html">Диалоги</a><a href="progress.html">Прогресс</a><a href="calendar.html">Календарь</a>
+      </nav>
+      <div class="sidebar-footer"><div class="streak-label">0 дней подряд</div><div class="progress-track"><span style="width:0%"></span></div><div class="sidebar-level">HSK 3.0 · Ур. 1 · 0%</div></div>
+    </aside>
+
+    <div class="main-column">
+      <header class="topbar">
+        <div class="topbar-language">Китайский <span class="badge">HSK 3.0 · Ур. 1</span></div>
+        <label class="search-field"><span class="sr-only">Поиск</span><input type="search" placeholder="Найти урок, слово или звук"></label>
+        <a class="profile-button guest-button" href="login.html">Войти</a>
+      </header>
+
+      <main class="page">
+        <header class="page-heading"><div><h1>Добро пожаловать. Начнём с основ.</h1><p>Прогресс пока пуст — выбери первое занятие.</p></div></header>
+
+        <section class="dashboard-hero dark-card">
+          <div>
+            <span class="badge badge-cinnabar">Урок 01 · Произношение</span>
+            <h2>Слышим разницу между вторым и третьим тоном</h2>
+            <p class="hero-meta">Видео · 6 мин &nbsp; Аудио · 12 примеров &nbsp; Практика · 8 фраз</p>
+            <div class="hero-progress"><div class="progress-track"><span style="width:0%; background:var(--gold)"></span></div><strong>0%</strong></div>
+          </div>
+          <div>
+            <div class="tone-preview"><div class="tone-glyph tone-2">má <span class="tone-arrow">↗</span></div><div class="tone-glyph tone-3">mǎ <span class="tone-arrow">∨</span></div></div>
+            <a class="button button-secondary" style="width:100%; margin-top:8px" href="lesson.html">Начать</a>
+          </div>
+        </section>
+
+        <section class="section-block">
+          <h2 class="section-heading">Сегодня</h2>
+          <div class="task-grid">
+            <article class="task-card card" style="border-left-color:var(--cinnabar)"><h3>Повторить слова</h3><p class="muted">0 карточек</p><span class="status-pill duration">0 мин</span></article>
+            <a class="task-card task-link card" href="examples.html" style="border-left-color:var(--audio)"><h3>Послушать живую речь</h3><p class="muted">朋友 · 6 клипов</p><span class="status-pill duration">5 мин</span></a>
+            <article class="task-card card"><h3>Разговорная сцена</h3><p class="muted">Знакомство</p><span class="status-pill duration">7 мин</span></article>
+          </div>
+        </section>
+
+        <section class="section-block">
+          <h2 class="section-heading">Быстрый доступ</h2>
+          <div class="quick-grid">
+            <a class="quick-card card" data-featured="true" href="pronunciation.html"><h3>Таблица пиньиня</h3><p class="muted">409 сочетаний</p></a>
+            <a class="quick-card card" href="practice.html"><h3>Пары тонов</h3><p class="muted">Слух + запись</p></a>
+            <a class="quick-card card" href="tutor.html"><h3>ИИ-разговор</h3><p class="muted">Свободная практика</p></a>
+            <a class="quick-card card" href="calendar.html"><h3>Календарь</h3><p class="muted">0 занятий</p></a>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

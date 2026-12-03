@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LangGym — тренажёр живых языков с произношением, диалогами и понятной программой.">
+  <title>LangGym — программа языков</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body class="program-page">
+  <main class="program-shell">
+    <section class="program-intro" aria-labelledby="program-title">
+      <a class="brand" href="index.html" aria-label="LangGym, программа языков">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="brand-glyph">语</span>
+          <span class="brand-glyph">学</span>
+          <span class="brand-glyph">声</span>
+        </span>
+        <span>
+          <span class="brand-name">LangGym</span>
+          <span class="brand-meaning" aria-label="Значение текущего знака">
+            <span>语 — язык</span>
+            <span>学 — учиться</span>
+            <span>声 — голос</span>
+          </span>
+        </span>
+      </a>
+
+      <div class="program-copy">
+        <p class="eyebrow">Тренажёр живой речи</p>
+        <h1 id="program-title">Слышать. Говорить. Понимать.</h1>
+        <p>Каждый язык получает собственную программу, уровни, навигацию и знак. Можно выбрать любое направление и изучать его независимо от остальных.</p>
+
+        <div class="tone-story" aria-label="Контуры четырёх китайских тонов">
+          <div class="tone-glyph tone-1">mā <span class="tone-arrow">→</span></div>
+          <div class="tone-glyph tone-2">má <span class="tone-arrow">↗</span></div>
+          <div class="tone-glyph tone-3">mǎ <span class="tone-arrow">∨</span></div>
+          <div class="tone-glyph tone-4">mà <span class="tone-arrow">↘</span></div>
+        </div>
+      </div>
+
+      <p>Стрелки показывают движение голоса: ровно, вверх, вниз-вверх или резко вниз.</p>
+    </section>
+
+    <section class="program-content" aria-labelledby="languages-title">
+      <header>
+        <p class="eyebrow">Программа LangGym</p>
+        <h2 id="languages-title">Выбери язык для изучения</h2>
+        <p>У каждого курса свой прогресс. Порядка прохождения нет: выбирай тот язык, который нужен тебе.</p>
+      </header>
+
+      <div class="language-programs">
+        <article class="program-card available">
+          <span class="language-mark">中文</span>
+          <div>
+            <span class="badge">Доступен сейчас</span>
+            <h3>Китайский</h3>
+            <p>Пиньинь, тоны, HSK 3.0, живые видеопримеры, голосовые диалоги и интервальное повторение.</p>
+          </div>
+          <a class="button" href="pages/dashboard.html">Посмотреть программу</a>
+        </article>
+
+        <article class="program-card">
+          <span class="language-mark" style="background: var(--cinnabar)">日</span>
+          <div>
+            <span class="badge badge-cinnabar">В разработке</span>
+            <h3>Японский</h3>
+            <p>Кана, кандзи, уровни JLPT, вежливость и разговорные конструкции.</p>
+          </div>
+          <button class="button button-secondary" type="button" disabled>Курс готовится</button>
+        </article>
+
+        <article class="program-card">
+          <span class="language-mark" style="background: var(--audio); font-family: Inter, sans-serif">BR</span>
+          <div>
+            <span class="badge status-audio">В разработке</span>
+            <h3>Бразильский португальский</h3>
+            <p>Бразильское произношение, повседневная речь и понимание живого темпа.</p>
+          </div>
+          <button class="button button-secondary" type="button" disabled>Курс готовится</button>
+        </article>
+      </div>
+
+      <p class="program-note">Сейчас готов только китайский курс. Когда появятся японский и португальский, любой из них можно будет выбрать сразу: заканчивать другой язык перед этим не потребуется.</p>
+    </section>
+  </main>
+</body>
+</html>
