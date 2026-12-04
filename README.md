@@ -11,3 +11,5 @@ The HSK path splits level 1 into 12 modules across pronunciation, characters, ev
 Vocabulary reference: [Chinese+ HSK 3.0](https://www.chineseplus.club/hsk/3/table/) provides pinyin, Russian translations and audio examples.
 
 Account registration and sign-in screens are available in `pages/register.html` and `pages/login.html`. They contain semantic, accessible forms; backend authentication is intentionally not connected yet.
+
+https://kernix01.github.io/LangGym/
