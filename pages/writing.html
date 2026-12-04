@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Тренажёр письма LangGym: порядок черт, ключи и иероглифы HSK 3.0.">
+  <title>Письмо — LangGym</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/hanzi-writer@3.5/dist/hanzi-writer.min.js" defer></script>
+  <script src="../assets/writing.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true"><span class="brand-glyph">语</span><span class="brand-glyph">学</span><span class="brand-glyph">声</span></span>
+        <span><span class="brand-name">LangGym</span><span class="brand-meaning"><span>语 — язык</span><span>学 — учиться</span><span>声 — голос</span></span></span>
+      </a>
+      <p class="language-caption">中文 · Mandarin · HSK 3.0</p>
+      <nav class="sidebar-nav" aria-label="Китайский курс">
+        <a href="dashboard.html">Обзор</a>
+        <a href="hsk-path.html">Путь HSK</a>
+        <a href="lesson.html">Уроки</a>
+        <a href="pronunciation.html">Произношение</a>
+        <a href="writing.html" aria-current="page">Письмо</a>
+        <a href="vocabulary.html">Словарь</a>
+        <a href="practice.html">Практика</a>
+        <a href="conversations.html">Диалоги</a>
+        <a href="progress.html">Прогресс</a>
+        <a href="calendar.html">Календарь</a>
+      </nav>
+      <div class="sidebar-footer"><div class="streak-label">0 дней подряд</div><div class="progress-track"><span style="width:0%"></span></div><div class="sidebar-level">HSK 3.0 · Ур. 1 · 0%</div></div>
+    </aside>
+
+    <div class="main-column">
+      <header class="topbar">
+        <div class="topbar-language">Китайский <span class="badge" id="writing-level-badge">HSK 3.0 · Ур. 1</span></div>
+        <label class="search-field"><span class="sr-only">Поиск знака</span><input id="writing-search" type="search" placeholder="Найти иероглиф, пиньинь или перевод"></label>
+        <a class="profile-button guest-button" href="login.html">Войти</a>
+      </header>
+
+      <main class="page writing-page">
+        <header class="page-heading writing-heading">
+          <div>
+            <p class="eyebrow">Черта за чертой</p>
+            <h1>Письмо и структура иероглифов</h1>
+            <p>Выбери знак, посмотри порядок черт и повтори его прямо в клетке.</p>
+          </div>
+          <div class="writing-summary" aria-label="Прогресс письма">
+            <span><strong id="writing-completed-count">0</strong><small>изучено</small></span>
+            <span><strong id="writing-visible-count">0</strong><small>в наборе</small></span>
+          </div>
+        </header>
+
+        <section class="writing-controls card" aria-label="Настройки набора">
+          <div class="writing-control-group">
+            <span class="control-label">Раздел</span>
+            <div class="segmented-control" id="writing-mode-tabs">
+              <button type="button" data-mode="radicals" aria-pressed="true">Ключи</button>
+              <button type="button" data-mode="characters" aria-pressed="false">Иероглифы</button>
+            </div>
+          </div>
+          <div class="writing-control-group writing-level-group">
+            <span class="control-label">HSK 3.0</span>
+            <div class="level-picker" id="writing-level-picker" aria-label="Выбор уровня HSK">
+              <button type="button" data-level="1" aria-pressed="true">1</button>
+              <button type="button" data-level="2" aria-pressed="false">2</button>
+              <button type="button" data-level="3" aria-pressed="false">3</button>
+              <button type="button" data-level="4" aria-pressed="false">4</button>
+              <button type="button" data-level="5" aria-pressed="false">5</button>
+              <button type="button" data-level="6" aria-pressed="false">6</button>
+              <button type="button" data-level="7" aria-pressed="false">7–9</button>
+            </div>
+          </div>
+        </section>
+
+        <div class="writing-layout">
+          <section class="writing-library" aria-labelledby="writing-library-title">
+            <div class="writing-library-heading">
+              <div><p class="eyebrow" id="writing-library-kicker">Стартовый набор</p><h2 id="writing-library-title">Частые ключи</h2></div>
+              <span class="writing-result-count" id="writing-result-count">0 знаков</span>
+            </div>
+            <div class="writing-group-filters" id="writing-group-filters" aria-label="Группы ключей"></div>
+            <div class="writing-card-grid" id="writing-card-grid"></div>
+            <div class="writing-empty" id="writing-empty" hidden>
+              <strong>Ничего не найдено</strong>
+              <span>Попробуй изменить запрос или выбрать другой раздел.</span>
+            </div>
+          </section>
+
+          <aside class="writing-trainer card" aria-labelledby="trainer-character">
+            <header class="trainer-heading">
+              <div>
+                <p class="eyebrow" id="trainer-kind">Ключ · природа и мир</p>
+                <div class="trainer-title-line">
+                  <h2 id="trainer-character">水</h2>
+                  <span id="trainer-pinyin">shuǐ</span>
+                </div>
+                <p id="trainer-meaning">вода</p>
+              </div>
+              <span class="trainer-state" id="trainer-state">Готово к обводке</span>
+            </header>
+
+            <div class="trainer-variants" id="trainer-variants" aria-label="Формы ключа"></div>
+
+            <div class="hanzi-stage" id="hanzi-stage">
+              <div id="hanzi-target" aria-label="Поле для обводки иероглифа"></div>
+              <div class="hanzi-loading" id="hanzi-loading">Загружаем черты…</div>
+            </div>
+
+            <div class="trainer-feedback" aria-live="polite">
+              <span><strong id="trainer-stroke">0</strong><small>правильных черт</small></span>
+              <span><strong id="trainer-mistakes">0</strong><small>ошибок</small></span>
+            </div>
+
+            <div class="trainer-actions">
+              <button class="button" id="start-quiz-button" type="button">Обводить</button>
+              <button class="button button-secondary" id="animate-button" type="button">Порядок черт</button>
+              <button class="button button-secondary" id="reset-button" type="button">Сбросить</button>
+            </div>
+
+            <p class="trainer-note" id="trainer-note">Проведи первую черту по бледному контуру. После двух ошибок появится подсказка.</p>
+            <p class="writing-source">Черты: <a href="https://hanziwriter.org/" target="_blank" rel="noreferrer">Hanzi Writer</a> · данные: <a href="https://github.com/skishore/makemeahanzi" target="_blank" rel="noreferrer">Make Me a Hanzi</a></p>
+          </aside>
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
